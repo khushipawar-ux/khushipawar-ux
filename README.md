@@ -67,4 +67,4 @@ Happy to collaborate on RAG applications, multilingual NLP, and FastAPI-based AI
 
 ## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/khushipawar12) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pawarkhushi.1204@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/khushipawar12) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pawarkhushi.1204@gmail.com) [![Portfolio]()]([https://khushipawarhere.vercel.app)
